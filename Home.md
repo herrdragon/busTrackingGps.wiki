@@ -15,9 +15,6 @@ Welcome to the busTrackingGps wiki!
 # Links
 
 1) [http://codeformiami.org/events/projects/transportation.html](http://codeformiami.org/events/projects/transportation.html)  
-
 2) [http://www.qtrandev.com/transit/](http://www.qtrandev.com/transit/)  
-
 3) [https://github.com/CyberStrike/miami-transit-api](https://github.com/CyberStrike/miami-transit-api)  
-
 4) [http://miamidade.gov/transit](http://miamidade.gov/transit)  

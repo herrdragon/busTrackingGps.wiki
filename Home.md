@@ -24,11 +24,15 @@ Welcome to the busTrackingGps wiki!
 
 # Hardware and existing components .
 
-We were thinking of making an Arduino GPS with Cell GSM hardware board . Rumor has it that about 10 % of Miami buses have real time location information online  with API that is good for open source data . We were  thinking of making an Arduino GPS & Cell GSM phone module to load on the buses . It seems that perhaps the remaining majority (90% of ) buses _already_ have GPS and internet onboard as 
-Automatic Vehicle Location  or "AVL" systems.  See links for Miami like 
+As a implementation for Miami Bus system in a hackathon, we were thinking of making an Arduino GPS with Cell GSM hardware board. We assumed that most Miami buses do not have location data since only a few buses show on the internet. Rumor has it that about 10 % of Miami buses have real time location information online  with API that is good for open source data . We were  thinking of making an Arduino GPS & Cell GSM phone module to load on the buses . 
+
+On second thoughts , it seems that perhaps the remaining majority (90% of ) buses _already_ have GPS and internet onboard as Automatic Vehicle Location  or "AVL" systems.  See links for Miami like 
 [AVL ]( https://www.miamidade.gov/DPMww/ProcurementNAS/pdf_files/RFP808/Contract_808_Ex_8-Price_Schedule_8-9-13.pdf ). 
 
+While the hardware may exist on the buses, there may be some software or City Budget issue that does not allow 90% of the Miami buses to have real time bus location data available to become open source or open data. 
 
-The API for these may not be proper or may be proprietary so these buses may not report location information to internet. The format for live data or Real Time bus location data may not exist for a open source and/or Google format.  Montreal , (NYC)[https://github.com/camsys/onebusaway-nyc]  , and many other systems exist for translating AVL data to such appropriate open source formats.  
+The API for these 90% may not be proper or may be proprietary so these buses may not report location information to internet. The format for live data or Real Time bus location data may not exist for a open source and/or Google format.  Montreal , [NYC](https://github.com/camsys/onebusaway-nyc)  , and many other systems exist and may translate bus system AVL data to such appropriate open source formats.  
 
-New buses may have location and internet connections with these AVL systems. Miami status TBD for most (90%? ) of bus routes .  . So one theory would be to use existing hardware that is already onboard buses. Else - if no hardware is onboard , then this  Arduino with GPS and GSM/Cell/internet connection is needed to be a source of bus location data 
+New buses may have location and internet connections with these AVL systems. Miami status TBD for most (90%? ) of bus routes .  . So one theory would be to use existing hardware that is already on-board buses. There is no sense in duplicating complicated systems. 
+
+Else - if no hardware is on-board Miami buses ( or the buses of interest to user) , then this  Arduino system with GPS and GSM/Cell/internet connection is needed to be a source of bus location data . It is also noted that some integrated Arduino boards that incorporate GPS with GSM cell modems may exist as a [integrated shields](http://www.robotshop.com/en/gps-gprs-gsm-arduino-shield.html) or even single board at a possible lower cost. 

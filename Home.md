@@ -11,3 +11,9 @@ Welcome to the busTrackingGps wiki!
 # Solar Panel
 
 1) For placing tracker on top of roof
+
+# Links
+
+1) [http://codeformiami.org/events/projects/transportation.html](http://codeformiami.org/events/projects/transportation.html)
+2) [http://www.qtrandev.com/transit/](http://www.qtrandev.com/transit/)
+3 

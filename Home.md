@@ -12,6 +12,8 @@ Welcome to the busTrackingGps wiki!
 
 1) For placing tracker on top of roof
 
+
+
 # Links
 
 1) [http://codeformiami.org/events/projects/transportation.html](http://codeformiami.org/events/projects/transportation.html)  
@@ -19,3 +21,12 @@ Welcome to the busTrackingGps wiki!
 3) [http://miami-transit-api.herokuapp.com](http://miami-transit-api.herokuapp.com)  
 4) [https://github.com/CyberStrike/miami-transit-api](https://github.com/CyberStrike/miami-transit-api)  
 5) [http://miamidade.gov/transit](http://miamidade.gov/transit)  
+
+# Hardware and existing components .
+
+We were thinking of making an Arduino GPS with Cell GSM hardware board . Rumor has it that about 10 % of Miami buses have real time location information online  with API that is good for open source data . We were  thinking of making an Arduino GPS & Cell GSM phone module to load on the buses . It seems that perhaps the remaining majority (90% of ) buses _already_ have GPS and internet onboard as "AVL" systems.  See links like 
+[AVL ]( https://www.miamidade.gov/DPMww/ProcurementNAS/pdf_files/RFP808/Contract_808_Ex_8-Price_Schedule_8-9-13.pdf )
+
+The API for these may not be proper or may be propietary so these buses may not report location information to internet. 
+
+New buses may have location and internet connections . Miami status TBD for most (90%? ) of bus routes .  . So one theory would be to use existing hardware that is already onboard buses. Else - if no hardware is onboard , then this  Arduino with GPS and GSM/Cell/internet connection is needed to be a source of bus location data 

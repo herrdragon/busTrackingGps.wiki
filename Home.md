@@ -27,7 +27,7 @@ Welcome to the busTrackingGps wiki!
 Considering using this as an implementation for Miami Bus system in a hackathon, we were thinking of making an Arduino GPS with Cell GSM hardware board. We assumed that most Miami buses do not have location data since only a few buses show on the internet with live data. It seems  that that about 10 % of Miami buses have real time location information online  with API that is good for open source data . We were  thinking of making an Arduino GPS & Cell GSM phone module to load on the buses with the assumption that most Miami buses do not have GPS onboard.  
 
 On second thoughts , it seems that perhaps the remaining majority (90% of ) buses _already_ have GPS and internet onboard as Automatic Vehicle Location  or "AVL" systems.  See links for Miami like this RFP for 
-[AVL ]( https://www.miamidade.gov/DPMww/ProcurementNAS/pdf_files/RFP808/Contract_808_Ex_8-Price_Schedule_8-9-13.pdf ). Or the  following  : [ Miami ]( http://www.miamidade.gov/transit/WebServices/Transit_XML_Data_Feeds.pdf)
+[AVL ]( https://www.miamidade.gov/DPMww/ProcurementNAS/pdf_files/RFP808/Contract_808_Ex_8-Price_Schedule_8-9-13.pdf ). Or the  following  : [ Miami XML data ]( http://www.miamidade.gov/transit/WebServices/Transit_XML_Data_Feeds.pdf)
 
 While the hardware may exist on the buses, there may be some software or City Budget issue that does not allow 90% of the Miami buses to have real time bus location data available to become open source or open data. 
 

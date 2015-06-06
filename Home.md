@@ -19,3 +19,5 @@ Welcome to the busTrackingGps wiki!
 2) [http://www.qtrandev.com/transit/](http://www.qtrandev.com/transit/)
 
 3) [https://github.com/CyberStrike/miami-transit-api](https://github.com/CyberStrike/miami-transit-api)
+
+4) [http://miamidade.gov/transit](http://miamidade.gov/transit)

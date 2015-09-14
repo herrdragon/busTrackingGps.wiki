@@ -1,4 +1,8 @@
-Welcome to the busTrackingGps wiki!
+Welcome!
+
+# Installation
+
+See the Installation page.
 
 # Components
 
@@ -22,7 +26,7 @@ Welcome to the busTrackingGps wiki!
 4) [https://github.com/CyberStrike/miami-transit-api](https://github.com/CyberStrike/miami-transit-api)  
 5) [http://miamidade.gov/transit](http://miamidade.gov/transit)  
 
-# Hardware and existing components .
+# Hardware and existing components
 
 Considering using this as an implementation for Miami Bus system in a hackathon, we were thinking of making an Arduino GPS with Cell GSM hardware board. We assumed that most Miami buses do not have location data since only a few buses show on the internet with live data. It seems  that that about 10 % of Miami buses have real time location information online  with API that is good for open source data . We were  thinking of making an Arduino GPS & Cell GSM phone module to load on the buses with the assumption that most Miami buses do not have GPS onboard.  
 

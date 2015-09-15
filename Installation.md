@@ -12,7 +12,8 @@ For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS
 1) Arduino board  
 2) GSM board  
 3) GPS board  
-4) USB cable (printer form factor)   
+4) USB cable (printer form factor)  
+5) SIM card (regular-sized SIM or use an adapter)     
 
 ### Connect hardware
 

@@ -23,4 +23,14 @@ For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS
 
 # Download Program Files From Repository
 
-1) Download the 3 program files from the repository (GPRSprogram, GPS-GPRS, GPSprogram
+1) Download the 3 program files from the repository (GPRSprogram, GPS-GPRS, GPSprogram).  
+2) GitHub provides a zip file to be downloaded for the repository.  
+3) Open the Arduino Sofware (IDE).  
+4) Load the "GPS-GPRS" file  
+* Although the files may work when placed in the same directory, it is advised to put each file in a separate directory if the IDE cannot load the file.  
+* For example, put "GPRSprogram" in a directory called "GPRSprogram", etc.  
+5) Notice in the "GPS-GPRS" file that there is a "#include <Adafruit_GPS.h>" entry. This references the "Adafruit_GPS" directory we obtained earlier.  
+6) Compile the program. It should be successful.  
+7) Connect the GPS Tracker to the computer.  
+8) In the Tools directory, select the correct Port if needed.  
+9) Upload the program to the GPS Tracker.  

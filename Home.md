@@ -2,7 +2,7 @@ Welcome!
 
 # Installation
 
-See the Installation page.
+See the [Installation](../Installation) page.
 
 # Components
 

@@ -35,3 +35,10 @@ For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS
 7) Connect the GPS Tracker to the computer.  
 8) In the Tools directory, select the correct Port if needed.  
 9) Upload the program to the GPS Tracker.  
+
+# Initial Testing
+
+1) Once plugged into a power supply, the GPS Tracker automatically attempts to obtain a GPS signal and send the data through the cellular connection with the SIM card.  
+2) The time to obtain the GPS signal can take up to 10 minutes (usually 5 minutes), so wait for it.  
+3) The Serial Monitor in the IDE (Tools/Serial Monitor) can be used to view the debug messages of the Arduino board.  
+4) Use the Code for Miami LeafletTransit web app to view new location data sent by the GPS Tracker.  

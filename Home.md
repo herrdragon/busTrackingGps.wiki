@@ -10,12 +10,12 @@ See the [Installation](../Installation) page.
 
 # Enclosure
 
-1) For on top of roof
+1) Regular enclosure for inside bus  
+2) Possible weather-proof enclosure for on top of roof
 
 # Solar Panel
 
-1) For placing tracker on top of roof
-
+1) Possible option for placing tracker on top of roof
 
 
 # Links

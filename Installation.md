@@ -29,6 +29,7 @@ For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS
 4) Load the "GPS-GPRS" file  
 * Although the files may work when placed in the same directory, it is advised to put each file in a separate directory if the IDE cannot load the file.  
 * For example, put "GPRSprogram" in a directory called "GPRSprogram", etc.  
+
 5) Notice in the "GPS-GPRS" file that there is a "#include <Adafruit_GPS.h>" entry. This references the "Adafruit_GPS" directory we obtained earlier.  
 6) Compile the program. It should be successful.  
 7) Connect the GPS Tracker to the computer.  

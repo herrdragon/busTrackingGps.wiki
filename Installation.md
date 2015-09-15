@@ -1,6 +1,10 @@
 # Install Arduino software (optional)
 
-1) Download the Arduino Software (IDE) from the website. [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
+1) Download the Arduino Software (IDE) from the website. [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)  
+2) Install the Arduino Software (IDE).  
+3) Download the "Adafruit GPS Library" from [https://learn.adafruit.com/adafruit-ultimate-gps/arduino-wiring](https://learn.adafruit.com/adafruit-ultimate-gps/arduino-wiring).  
+4) Extract the files to the "libraries/Adafruit_GPS" directory in the Arduino Software (IDE) installation location.  
+For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS  
 
 # Setup Hardware
 
@@ -16,6 +20,6 @@
 2) A wired board for Code for MIA is:  
 ![Connected Arduino board](http://qtrandev.com/transit/screenshots/arduino_board.jpg)
 
-# Download Program
+# Download Program Files From Repository
 
-1) Download to board
+1) Download the 3 program files from the repository (GPRSprogram, GPS-GPRS, GPSprogram

@@ -8,6 +8,7 @@
 1) Arduino board  
 2) GSM board  
 3) GPS board  
+4) USB cable (printer form factor)   
 
 ### Connect hardware
 

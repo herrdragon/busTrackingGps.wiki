@@ -2,7 +2,7 @@ Welcome!
 
 # Installation
 
-See the [Installation](../Installation) page.
+See the [Installation](https://github.com/herrdragon/busTrackingGps/wiki/Installation) page.
 
 # Components
 

@@ -31,7 +31,7 @@ For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS
 * For example, put "GPRSprogram" in a directory called "GPRSprogram", etc.  
 
 5) Notice in the "GPS-GPRS" file that there is a "#include <Adafruit_GPS.h>" entry. This references the "Adafruit_GPS" directory we obtained earlier.  
-6) (Optional) Specify IP address of server to send data (GET REQUEST).
+6) (Optional) Specify IP address of server to send data (GET REQUEST).  
 7) Compile the program. It should be successful.  
 8) Connect the GPS Tracker to the computer.  
 9) In the Tools directory, select the correct Port if needed.  

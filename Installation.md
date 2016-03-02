@@ -5,6 +5,7 @@
 3) Download the "Adafruit GPS Library" from [https://learn.adafruit.com/adafruit-ultimate-gps/arduino-wiring](https://learn.adafruit.com/adafruit-ultimate-gps/arduino-wiring).  
 4) Extract the files to the "libraries/Adafruit_GPS" directory in the Arduino Software (IDE) installation location.  
 For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS  
+![](https://cloud.githubusercontent.com/assets/1198220/13447044/52a2db4a-dfe6-11e5-9087-1b549e4fb564.png)  
 
 # Setup Hardware
 

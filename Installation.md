@@ -36,6 +36,7 @@ For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS
 9) In the Tools directory, select the correct Port if needed.  
 ![](https://cloud.githubusercontent.com/assets/1198220/13446937/82270f04-dfe5-11e5-9028-cda4c3425489.png)  
 10) Upload the program to the GPS Tracker.  
+![](https://cloud.githubusercontent.com/assets/1198220/13446975/c3acda9e-dfe5-11e5-8be6-d844032c580e.png)  
 
 # Initial Testing
 

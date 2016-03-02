@@ -34,6 +34,7 @@ For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS
 7) Compile the program. It should be successful.  
 8) Connect the GPS Tracker to the computer.  
 9) In the Tools directory, select the correct Port if needed.  
+![](https://cloud.githubusercontent.com/assets/1198220/13446937/82270f04-dfe5-11e5-9028-cda4c3425489.png)  
 10) Upload the program to the GPS Tracker.  
 
 # Initial Testing

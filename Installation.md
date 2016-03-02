@@ -29,6 +29,7 @@ For example: C:\Program Files (x86)\Arduino\libraries\Adafruit_GPS
 3) Open the Arduino Sofware (IDE).  
 4) Load the "GPS-GPRS" file  
 * Although the files may work when placed in the same directory, it is advised to put the file in a separate directory if the IDE cannot load the file.  
+* ![](https://cloud.githubusercontent.com/assets/1198220/13447067/a6a1413c-dfe6-11e5-9737-114c168170d9.png)  
 
 5) Notice in the "GPS-GPRS" file that there is a "#include <Adafruit_GPS.h>" entry. This references the "Adafruit_GPS" directory we obtained earlier.  
 6) (Optional) Specify IP address of server to send data (GET REQUEST).  
